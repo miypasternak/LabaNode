@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+    <h1>Новости</h1>
+    <% data.forEach(function(item) { %>
+        <p><a href="/news/<%= item.idNews %>"> <%= item.titleNews%></a></p>
+        <p><%= item.descriptionNews %></p>
+    <% }) %>
+</body>
+</html>

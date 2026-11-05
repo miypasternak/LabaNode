@@ -6,5 +6,6 @@ const jsonParser = express.json();
 const homeController = require("../controllers/homeController.js");
 
 router.get("/", homeController.getIndex);
+router.get("/news/:idNews", homeController.getNews);
 
 module.exports = router;

@@ -1,5 +1,4 @@
 const mysql = require("mysql2");
-const { connect } = require("./routes");
 connection = mysql.createConnection({
     host: "localhost",
     user: "root",
